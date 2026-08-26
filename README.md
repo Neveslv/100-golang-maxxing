@@ -25,6 +25,3 @@ Os exercícios usam somente a biblioteca padrão do Go. APIs HTTP são testadas 
 - `nivel_3_avancado`: ponteiros, interfaces, erros e closures;
 - `nivel_4_concorrencia`: goroutines, canais, mutexes e contextos;
 - `nivel_5_producao`: arquivos, JSON, HTTP, CSV, segurança e arquitetura.
-
-O repositório local está preparado para receber o remote `https://github.com/Neveslv/100-golang-maxxing`. O commit e o push devem ser feitos conscientemente pelo proprietário.
-
