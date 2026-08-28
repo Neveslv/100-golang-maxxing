@@ -1,4 +1,4 @@
-package main
+package referencia
 
 func MaiorDeTres(a, b, c int) int {
 	maior := a
