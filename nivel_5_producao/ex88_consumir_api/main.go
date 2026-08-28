@@ -1,10 +1,18 @@
 package main
 
-// Exercício: Exercício 88 — Consumir API
+// Exercicio: Exercício 88 — Consumir API
 //
 // Objetivo: Faça uma requisição GET, valide o status e devolva o corpo da API.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import (
+	_ "fmt"
+	_ "io"
+	"net/http"
+)
+
+func ConsumirAPI(url string, client *http.Client) (string, error) {
+	panic("TODO: implemente ConsumirAPI")
+}
+
 func main() {}

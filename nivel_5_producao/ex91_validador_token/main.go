@@ -1,10 +1,17 @@
 package main
 
-// Exercício: Exercício 91 — Validador de token
+// Exercicio: Exercício 91 — Validador de token
 //
 // Objetivo: Valide o token esperado no cabeçalho Authorization usando o esquema Bearer.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import "net/http"
+
+func ValidarToken(r *http.Request, esperado string) bool {
+	panic("TODO: implemente ValidarToken")
+}
+func MiddlewareToken(proximo http.Handler, esperado string) http.Handler {
+	panic("TODO: implemente MiddlewareToken")
+}
+
 func main() {}

@@ -1,10 +1,12 @@
 package main
 
-// Exercício: Exercício 20 — Fibonacci
+// Exercicio: Exercício 20 — Fibonacci
 //
 // Objetivo: Retorne iterativamente o termo N da sequência de Fibonacci, começando em F0 = 0.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+func Fibonacci(n int) int {
+	panic("TODO: implemente Fibonacci")
+}
+
 func main() {}

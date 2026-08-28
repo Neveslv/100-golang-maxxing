@@ -1,10 +1,12 @@
 package main
 
-// Exercício: Exercício 02 — Soma
+// Exercicio: Exercício 02 — Soma
 //
 // Objetivo: Receba dois inteiros e retorne a soma deles na função Soma.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+func Soma(a, b int) int {
+	panic("TODO: implemente Soma")
+}
+
 func main() {}

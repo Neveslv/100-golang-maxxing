@@ -1,10 +1,25 @@
 package main
 
-// Exercício: Exercício 77 — Map concorrente
+// Exercicio: Exercício 77 — Map concorrente
 //
 // Objetivo: Proteja leitura e escrita de um map com sync.RWMutex.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import "sync"
+
+type MapaSeguro struct {
+	mu    sync.RWMutex
+	dados map[string]int
+}
+
+func NovoMapaSeguro() *MapaSeguro {
+	panic("TODO: implemente NovoMapaSeguro")
+}
+func (m *MapaSeguro) Definir(chave string, valor int) {
+	panic("TODO: implemente Definir")
+}
+func (m *MapaSeguro) Obter(chave string) (int, bool) {
+	panic("TODO: implemente Obter")
+}
+
 func main() {}

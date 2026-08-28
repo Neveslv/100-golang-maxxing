@@ -1,10 +1,17 @@
 package main
 
-// Exercício: Exercício 51 — Parser de inteiro
+// Exercicio: Exercício 51 — Parser de inteiro
 //
 // Objetivo: Encapsule strconv.Atoi e transforme erros em uma mensagem amigável.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import (
+	_ "fmt"
+	_ "strconv"
+)
+
+func ParseInteiro(texto string) (int, error) {
+	panic("TODO: implemente ParseInteiro")
+}
+
 func main() {}

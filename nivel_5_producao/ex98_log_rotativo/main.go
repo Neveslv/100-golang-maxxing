@@ -1,10 +1,19 @@
 package main
 
-// Exercício: Exercício 98 — Log rotativo
+// Exercicio: Exercício 98 — Log rotativo
 //
 // Objetivo: Grave cada mensagem no arquivo correspondente à data, alternando o arquivo diariamente.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import (
+	_ "fmt"
+	_ "os"
+	_ "path/filepath"
+	"time"
+)
+
+func GravarLogPorData(diretorio string, data time.Time, mensagem string) (string, error) {
+	panic("TODO: implemente GravarLogPorData")
+}
+
 func main() {}

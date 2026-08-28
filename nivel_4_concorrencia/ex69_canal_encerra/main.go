@@ -1,10 +1,12 @@
 package main
 
-// Exercício: Exercício 69 — Canal de encerramento
+// Exercicio: Exercício 69 — Canal de encerramento
 //
 // Objetivo: Interrompa um loop concorrente quando receber um sinal em um canal.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+func ExecutarAteSinal(parar <-chan struct{}) <-chan int {
+	panic("TODO: implemente ExecutarAteSinal")
+}
+
 func main() {}

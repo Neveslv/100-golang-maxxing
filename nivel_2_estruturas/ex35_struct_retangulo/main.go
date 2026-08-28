@@ -1,10 +1,20 @@
 package main
 
-// Exercício: Exercício 35 — Struct Retângulo
+// Exercicio: Exercício 35 — Struct Retângulo
 //
 // Objetivo: Crie Retangulo com métodos Area e Perimetro.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+type Retangulo struct {
+	Largura float64
+	Altura  float64
+}
+
+func (r Retangulo) Area() float64 {
+	panic("TODO: implemente Area")
+}
+func (r Retangulo) Perimetro() float64 {
+	panic("TODO: implemente Perimetro")
+}
+
 func main() {}

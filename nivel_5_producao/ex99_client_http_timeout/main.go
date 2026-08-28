@@ -1,10 +1,17 @@
 package main
 
-// Exercício: Exercício 99 — Timeout de client HTTP
+// Exercicio: Exercício 99 — Timeout de client HTTP
 //
 // Objetivo: Crie um client HTTP configurado com timeout de 500 milissegundos.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import (
+	"net/http"
+	_ "time"
+)
+
+func NovoClienteHTTP() *http.Client {
+	panic("TODO: implemente NovoClienteHTTP")
+}
+
 func main() {}

@@ -1,10 +1,14 @@
 package main
 
-// Exercício: Exercício 12 — Contador de vogais
+// Exercicio: Exercício 12 — Contador de vogais
 //
 // Objetivo: Conte vogais, sem diferenciar maiúsculas, minúsculas ou acentos comuns.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import _ "strings"
+
+func ContarVogais(texto string) int {
+	panic("TODO: implemente ContarVogais")
+}
+
 func main() {}

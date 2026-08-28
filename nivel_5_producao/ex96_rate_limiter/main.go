@@ -1,10 +1,27 @@
 package main
 
-// Exercício: Exercício 96 — Rate limiter
+// Exercicio: Exercício 96 — Rate limiter
 //
 // Objetivo: Permita no máximo N requisições em uma janela simples de um segundo.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import (
+	"sync"
+	"time"
+)
+
+type RateLimiter struct {
+	mu       sync.Mutex
+	limite   int
+	inicio   time.Time
+	contagem int
+}
+
+func NovoRateLimiter(limite int) *RateLimiter {
+	panic("TODO: implemente NovoRateLimiter")
+}
+func (r *RateLimiter) Permitir() bool {
+	panic("TODO: implemente Permitir")
+}
+
 func main() {}

@@ -1,10 +1,14 @@
 package main
 
-// Exercício: Exercício 11 — Tabuada
+// Exercicio: Exercício 11 — Tabuada
 //
 // Objetivo: Retorne as dez linhas da tabuada de um número no formato N x I = Resultado.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import _ "fmt"
+
+func Tabuada(numero int) []string {
+	panic("TODO: implemente Tabuada")
+}
+
 func main() {}
