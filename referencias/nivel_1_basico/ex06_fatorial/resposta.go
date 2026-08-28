@@ -1,4 +1,4 @@
-package main
+package referencia
 
 func Fatorial(numero int) int {
 	if numero < 0 {
