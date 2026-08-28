@@ -1,10 +1,12 @@
 package main
 
-// Exercício: Exercício 36 — Interseção de slices
+// Exercicio: Exercício 36 — Interseção de slices
 //
 // Objetivo: Retorne os elementos comuns aos dois slices, sem repetir valores.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+func Interseccao(primeiro, segundo []int) []int {
+	panic("TODO: implemente Interseccao")
+}
+
 func main() {}

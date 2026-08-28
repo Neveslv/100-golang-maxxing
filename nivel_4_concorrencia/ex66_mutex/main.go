@@ -1,10 +1,14 @@
 package main
 
-// Exercício: Exercício 66 — Mutex
+// Exercicio: Exercício 66 — Mutex
 //
 // Objetivo: Resolva a condição de corrida protegendo incrementos compartilhados com sync.Mutex.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import _ "sync"
+
+func IncrementarComMutex(repeticoes, quantidade int) int {
+	panic("TODO: implemente IncrementarComMutex")
+}
+
 func main() {}

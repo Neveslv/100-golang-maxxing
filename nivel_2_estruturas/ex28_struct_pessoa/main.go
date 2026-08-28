@@ -1,10 +1,17 @@
 package main
 
-// Exercício: Exercício 28 — Struct Pessoa
+// Exercicio: Exercício 28 — Struct Pessoa
 //
 // Objetivo: Crie Pessoa com Nome e Idade e um método EhMaiorDeIdade.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+type Pessoa struct {
+	Nome  string
+	Idade int
+}
+
+func (p Pessoa) EhMaiorDeIdade() bool {
+	panic("TODO: implemente EhMaiorDeIdade")
+}
+
 func main() {}

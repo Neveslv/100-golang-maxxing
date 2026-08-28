@@ -1,10 +1,14 @@
 package main
 
-// Exercício: Exercício 55 — Calculadora com closures
+// Exercicio: Exercício 55 — Calculadora com closures
 //
 // Objetivo: Crie uma fábrica de funções matemáticas para os operadores básicos.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import _ "errors"
+
+func CriarOperacao(operador rune) (func(float64, float64) float64, error) {
+	panic("TODO: implemente CriarOperacao")
+}
+
 func main() {}

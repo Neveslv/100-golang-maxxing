@@ -1,10 +1,19 @@
 package main
 
-// Exercício: Exercício 56 — Erro de timeout
+// Exercicio: Exercício 56 — Erro de timeout
 //
 // Objetivo: Simule uma operação e retorne o erro customizado Prazo Excedido quando a duração ultrapassar o prazo.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import "time"
+
+type ErroPrazoExcedido struct{}
+
+func (ErroPrazoExcedido) Error() string {
+	panic("TODO: implemente Error")
+}
+func ExecutarComPrazo(duracao, prazo time.Duration) error {
+	panic("TODO: implemente ExecutarComPrazo")
+}
+
 func main() {}

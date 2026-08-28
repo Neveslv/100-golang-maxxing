@@ -1,10 +1,12 @@
 package main
 
-// Exercício: Exercício 18 — Desconto
+// Exercicio: Exercício 18 — Desconto
 //
 // Objetivo: Calcule o valor final de um preço aplicando uma porcentagem de desconto.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+func AplicarDesconto(preco, percentual float64) float64 {
+	panic("TODO: implemente AplicarDesconto")
+}
+
 func main() {}

@@ -1,10 +1,17 @@
 package main
 
-// Exercício: Exercício 94 — Base64
+// Exercicio: Exercício 94 — Base64
 //
 // Objetivo: Codifique e decodifique strings usando Base64.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import _ "encoding/base64"
+
+func CodificarBase64(texto string) string {
+	panic("TODO: implemente CodificarBase64")
+}
+func DecodificarBase64(texto string) (string, error) {
+	panic("TODO: implemente DecodificarBase64")
+}
+
 func main() {}

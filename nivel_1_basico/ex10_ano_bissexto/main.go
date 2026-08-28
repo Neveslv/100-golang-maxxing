@@ -1,10 +1,12 @@
 package main
 
-// Exercício: Exercício 10 — Ano bissexto
+// Exercicio: Exercício 10 — Ano bissexto
 //
 // Objetivo: Valide as regras do calendário gregoriano para um ano bissexto.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+func EhBissexto(ano int) bool {
+	panic("TODO: implemente EhBissexto")
+}
+
 func main() {}

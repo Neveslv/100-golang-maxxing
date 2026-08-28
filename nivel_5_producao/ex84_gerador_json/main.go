@@ -1,10 +1,19 @@
 package main
 
-// Exercício: Exercício 84 — Gerador JSON
+// Exercicio: Exercício 84 — Gerador JSON
 //
 // Objetivo: Formate uma struct Usuario como string JSON.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+import _ "encoding/json"
+
+type Usuario struct {
+	Nome  string `json:"nome"`
+	Email string `json:"email"`
+}
+
+func UsuarioParaJSON(usuario Usuario) (string, error) {
+	panic("TODO: implemente UsuarioParaJSON")
+}
+
 func main() {}

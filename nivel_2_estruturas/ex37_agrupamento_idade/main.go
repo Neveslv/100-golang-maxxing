@@ -1,10 +1,17 @@
 package main
 
-// Exercício: Exercício 37 — Agrupamento por idade
+// Exercicio: Exercício 37 — Agrupamento por idade
 //
 // Objetivo: Agrupe pessoas nas faixas 0-17, 18-59 e 60+ em um map.
 //
-// A implementação de referência está em resposta.go e os testes mostram o
-// comportamento esperado. Escreva sua própria resposta neste arquivo ou use
-// este main como ponto de partida para experimentar a solução.
+// Implemente a funcao ou os tipos abaixo conforme o objetivo do exercicio.
+type Pessoa struct {
+	Nome  string
+	Idade int
+}
+
+func AgruparPorFaixa(pessoas []Pessoa) map[string][]Pessoa {
+	panic("TODO: implemente AgruparPorFaixa")
+}
+
 func main() {}
